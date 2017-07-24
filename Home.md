@@ -1,0 +1,3 @@
+# Orbit Simulation
+
+This project is a 2D orbital mechanics simulation that takes initial conditions from the user, and calculates the orbital path and other information on the satellite. The orbital path and related data are determined by a recursive process that applies the gravitational force to the satellite. The inputted information is the mass of both bodies, their position, and the velocity of the satellite, and the outputs can be eccentricity and the changes in velocity and position.
