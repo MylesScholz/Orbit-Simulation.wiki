@@ -2,7 +2,7 @@
 
 All controls can be found by opening the side panel by pressing Escape:
 
-[Insert Informative Picture Here]
+<a href="http://imgur.com/NlcjKtY"><img src="http://i.imgur.com/NlcjKtY.png" title="source: imgur.com" /></a>
 
 ### Pausing and Saving
 The simulation can be paused by pressing the Spacebar. This also saves the game to a file which allows the simulation to continue from where it left off next time the program is launched.
