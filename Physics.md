@@ -1,3 +1,5 @@
+<nowiki>*</nowiki> features that have not been implemented yet
+
 # Simulation Physics
 
 ## Particle-Particle & Particle-Mesh
