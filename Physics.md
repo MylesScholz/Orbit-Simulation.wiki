@@ -9,8 +9,11 @@
 The basic method of calculating net accelerations for each body involves adding the gravitational attraction from all other bodies.
 
 ### Particle-Mesh *
+Space is divided up and particles are added to individual grids. Rather than calculating the gravitational attractions for every body on every other body, attraction is calculated for every grid, reducing computational time. However, this is inaccurate for bodies close together.
 
 ### Particle-Particle Particle-Mesh (P3M) *
+
+A combination of particle-particle and particle-mesh.
 
 ## Numerical Integration
 
