@@ -1,5 +1,12 @@
 # Orbit Simulation
 
-This project is a 2D orbital mechanics simulation that takes initial conditions from the user, and calculates the orbital path and other information on a satellite or satellites. The orbital path and related data are determined by a recursive process that applies the gravitational forces to the satellites. The inputted information is the mass of all bodies, their positions, and their velocities, and the outputs are the orbital path and the changes in velocity, position, and acceleration.
+This project is a 2D orbital mechanics simulation that takes initial conditions from the user, and calculates the orbital path and other information on a satellite or satellites. The orbital path and related data are determined by a recursive process that applies the gravitational forces to the satellites. The inputted information is the mass of all bodies, their positions, and velocities. The outputs are the orbital path and the changes in velocity, position, and acceleration. Shown below is a basic orbital system with two planets and a comet orbiting around a star.
 
 <a href="http://imgur.com/PO9oZya"><img src="http://i.imgur.com/PO9oZya.png" title="source: imgur.com" /></a>
+
+## Controls
+
+### Creating New Bodies
+New planets are added using left click and new stars with right click. Clicking and dragging will give the orbital body a velocity in the opposite direction like a slingshot. This also displays a orbit path prediction.
+### Focus
+At the beginning of the simulation, the first body is the focused body and in the center of the frame. The focus can be changed with the N key to go to the next body or with the Control key to go to the nearest body to the mouse cursor.
