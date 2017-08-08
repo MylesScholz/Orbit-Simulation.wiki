@@ -2,7 +2,7 @@
 
 All controls can be found by opening the side panel by pressing Escape:
 
-<a href="http://imgur.com/3xJiKCe"><img src="http://i.imgur.com/3xJiKCe.png" title="source: imgur.com" /></a>
+[Insert Informative Picture Here]
 
 ### Creating New Bodies
 New planets are added using left click and new stars with right click. Clicking and dragging will give the orbital body a velocity in the opposite direction like a slingshot. This also displays a orbit path prediction.
