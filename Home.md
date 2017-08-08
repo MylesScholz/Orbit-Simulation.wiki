@@ -5,3 +5,5 @@ This project is a 2D orbital mechanics simulation that attempts to simulate N-bo
 <a href="http://imgur.com/PO9oZya"><img src="http://i.imgur.com/PO9oZya.png" title="source: imgur.com" /></a>
 
  Shown above is a basic orbital system with two planets and a comet orbiting around a star.
+
+<a href="http://imgur.com/a/FspPz"><img src="http://imgur.com/a/FspPz" title="source: imgur.com" /></a>
