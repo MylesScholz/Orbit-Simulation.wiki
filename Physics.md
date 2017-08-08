@@ -29,4 +29,4 @@ A fourth-order method based off of Euler's method that creates more accurate orb
 
 ### Leapfrog (Velocity Verlet)
 
-Second-order and symplectic. Being second-order, it is more accurate than Euler's method, but less accurate than RK4 in the short-term. However, it is symplectic, which means that it conserves the Hamiltonian (or total energy): It is less prone to systematic errors in the long-term as compared to non-symplectic methods like Euler's and RK4.
+Second-order and symplectic. Being second-order, it is more accurate than Euler's method, but less accurate than RK4 in the short-term. However, it is symplectic, which means that it remains consistent with Hamilton's equations, thereby conserving total energy every iteration: It is less prone to systematic errors in the long-term as compared to non-symplectic methods like Euler's and RK4.
