@@ -4,6 +4,9 @@ All controls can be found by opening the side panel by pressing Escape:
 
 [Insert Informative Picture Here]
 
+### Pausing and Saving
+The simulation can be paused by pressing the Spacebar. This also saves the game to a file which allows the simulation to continue from where it left off next time the program is launched.
+
 ### Creating New Bodies
 New planets are added using left click and new stars with right click. Clicking and dragging will give the orbital body a velocity in the opposite direction like a slingshot. This also displays a orbit path prediction.
 
