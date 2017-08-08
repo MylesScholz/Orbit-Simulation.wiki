@@ -27,3 +27,6 @@ The user can reset the velocity of the focused body by pressing the M key. This 
 
 ### Purging Rogue Planets
 The P key will delete all planets that are not orbiting a star.
+
+### Changing the Simulation Step
+The < and > keys decrease and increase the step size of the simulation respectively. Increasing the step size will make the simulation run faster, but less accurately and vice versa.
