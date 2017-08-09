@@ -9,4 +9,4 @@ A basic orbital system with two planets and a comet orbiting around a star.
 <a href="http://imgur.com/88acQm1"><img src="http://imgur.com/88acQm1.png" title="source: imgur.com" /></a>
 A star system
 
-<a href="http://imgur.com/a/1iIRN"><img src="http://imgur.com/a/1iIRN" title="source: imgur.com" /></a>
+<a href="http://imgur.com/a/1iIRN"><img src="http://imgur.com/a/1iIRN.png" title="source: imgur.com" /></a>
